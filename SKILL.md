@@ -3,7 +3,7 @@ name: clarity-audit
 description: Apply George Orwell's writing rules to diagnose and improve prose clarity.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - clarity-audit
