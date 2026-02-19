@@ -3,7 +3,7 @@ name: clarity-audit
 description: Apply George Orwell's writing rules to diagnose and improve prose clarity.
 license: MIT
 metadata:
-  version: 1.0.3599
+  version: 1.0.3600
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
